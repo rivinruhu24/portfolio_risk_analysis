@@ -10,7 +10,7 @@ I evaluated 231 portfolios to assess the stability of a historical Sharpe ratio 
 
 The mix with the highest Sharpe ratio in 2017–2021 held 25% U.S. stocks and 75% bonds. Its Sharpe ratio fell from **1.27 to −0.10** in 2022–2025. A fixed 90/10 portfolio earned a higher compound return in those four years, with a larger peak-to-trough loss.
 
-![Annualized Sharpe ratios of six portfolios across two periods](figures/sharpe.png)
+![Annualized Sharpe ratios of six portfolios across two periods](sharpe.png)
 
 | Portfolio | 2022–2025 compound annual growth | Maximum month-end drawdown | Ending value |
 |---|---:|---:|---:|
